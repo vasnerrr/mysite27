@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>ВекоНика — мебель на заказ в Москве и области</title>
+<link rel="stylesheet" href="style.css"><script defer src="main.js"></script></head>
+<body>
+<header id="top"><a class="brand" href="#top"><svg width="39" height="39" viewBox="0 0 40 40"><rect x="1" y="3" width="17" height="34" rx="6" fill="#744bff"/><rect x="21" y="3" width="17" height="15.5" rx="6" fill="#ffac18"/><rect x="21" y="21.5" width="17" height="15.5" rx="6" fill="#744bff"/></svg>ВекоНика</a>
+<nav id="nav"><a href="#catalog">Мебель и цены</a><a href="#assembly">Сборка</a><a href="#estimate">Расчёт</a><a href="#works">Проекты</a><a href="#contacts">Контакты</a></nav>
+<a class="phone" href="tel:+74959612614">+7 (495) 961-26-14</a><button class="light" data-calc>Рассчитать проект</button><button class="burger" aria-controls="nav" aria-label="Меню" aria-expanded="false">☰</button></header>
+<div class="hero">
+<h1>Мебель на заказ<br>под ваш <button id="switch" aria-label="Включить лампу" aria-pressed="false"><span></span></button> интерьер</h1>
+<p>От замера до монтажа в Москве и области</p>
+<div class="buttons"><button class="light" data-calc>Рассчитать стоимость</button><a class="outline" href="#catalog">Выбрать мебель</a></div>
+<div class="stage">
+<svg class="spark" viewBox="0 0 54 60" fill="currentColor"><path d="M20 10Q20 32 0 35Q20 38 20 60Q22 38 40 35Q22 32 20 10M45 0Q45 12 35 13Q45 14 45 26Q46 14 55 13Q46 12 45 0"/></svg>
+<svg class="scribble" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M5 61Q49 30 37 15C18 -3 14 81 85 34M61 64l14 6"/></svg>
+<div class="glow"></div><img src="unit.png" width="1984" height="793" alt="Визуализация дубовой тумбы с сиреневыми ящиками">
+<button class="spot" aria-label="Рельефный фасад" aria-expanded="false">+</button>
+<button class="spot" aria-label="Открытая ниша" aria-expanded="false">+</button>
+<button class="spot" aria-label="Выдвижные ящики" aria-expanded="false">+</button>
+<div id="tip" hidden role="status"></div></div></div>
+<main>
+<section id="assembly">
+<div class="sticky">
+<div class="buildtext"><h2>Собираем <br>по деталям</h2>
+<p>Прокрутите страницу, чтобы собрать тумбу</p>
+<div id="steps"></div>
+<a href="#catalog" class="underline">Перейти к выбору мебели</a></div>
+<div class="model"><canvas width="1560" height="1140" aria-label="Модель тумбы с реечным фасадом, открытой нишей и ящиками"></canvas><div id="meter"><i></i></div></div>
+</div></section><section id="catalog"><h2>Выберите мебель</h2><div id="tabs"></div>
+<div class="preview"><img id="room" src="0.jpg" alt=""><div><h3 id="name"></h3><p id="about"></p><strong id="rate"></strong><button class="dark" data-calc>Рассчитать стоимость</button></div></div>
+<div class="row"><small>Интерьеры — визуализации. Цены ориентировочные.</small><a class="underline" href="#works">Смотреть готовые работы</a></div></section>
+<section id="estimate">
+<h2>Сколько будет стоить <span>ваш проект?</span></h2>
+<div class="calcgrid"><div class="inputs">
+<label>Что рассчитываем?<select id="kind"></select></label>
+<p id="desc"></p>
+<label for="size" id="unit"></label><div class="quantity"><button id="minus" aria-label="Уменьшить">−</button><input id="size" value="3" type="number" required min="0.01" max="999" step="0.01"><button id="plus" aria-label="Увеличить">+</button></div>
+<input type="range" id="slider" min="0.1" max="12" step="0.1" value="3" aria-label="Изменить размер">
+<p id="basis"></p><button id="add" class="dark">Добавить в смету</button></div>
+<div class="total"><h3>Примерная стоимость</h3><output id="price" aria-live="polite"></output><div id="lines"></div>
+<small>Расчёт по стартовым ценам фабрики. Материалы и фурнитура влияют на итог. Доставку и монтаж уточняйте отдельно.</small>
+<button id="email" class="light">Оставить заявку</button>
+</div></div></section>
+<section id="process"><div><div class="kicker">Своё производство с 1998 года</div><h2>От замера до монтажа</h2><p>Мастерскую в Москве можно посетить по записи. Здесь можно сравнить образцы отделки и увидеть мебель в процессе сборки.</p><a class="underline" href="#contacts">Связаться с мастерской</a></div>
+<div class="steps"><article><h3>Замер и планировка</h3>Начните с фото комнаты или эскиза. На замере специалист проверит размеры стен, ниши и расположение коммуникаций.</article>
+<article><h3>Чертёж и смета</h3>Выберите материалы и наполнение. До подписания договора можно бесплатно внести изменения в проект.</article>
+<article><h3>Изготовление</h3>На собственном производстве фабрика изготавливает детали по согласованным чертежам и проверяет качество отделки.</article>
+<article><h3>Доставка и монтаж</h3>Мастера устанавливают мебель и регулируют фурнитуру. При приёмке проверьте ход ящиков, открывание дверей и стыки.</article></div></section>
+<section id="works"><h2>Готовые работы</h2><div id="filters" aria-label="Категории работ"></div><div class="gallery"></div></section><section id="faq"><div><h2>Остались <br>вопросы?</h2><a href="tel:+74959612614" class="underline">Позвонить в мастерскую</a></div><div>
+<details><summary>Сколько времени займёт изготовление?</summary>Простые изделия занимают 15–25 рабочих дней, комплекты — 25–40. Сложная отделка может потребовать больше времени. Срок фиксируется в договоре.</details>
+<details><summary>Что входит в стоимость?</summary>Замер входит в проект. Монтаж указывается отдельной строкой. В смете уточните стоимость доставки, фурнитуры и дополнительных элементов.</details>
+<details><summary>Можно прислать свой проект?</summary>Да. Добавьте к заявке эскизы, фотографии или проект в формате PDF. Можно приложить до пяти файлов общим объёмом до 10 МБ.</details>
+<details><summary>Какая гарантия на мебель?</summary>Срок и условия зависят от конструкции, отделки и монтажа. Они указаны в договоре. <button data-info="warranty" class="underline">Условия гарантии</button></details></div></section>
+</main>
+<dialog id="request" aria-labelledby="title"><button id="close" type="button" aria-label="Закрыть">×</button>
+<h3 id="title">Заявка на расчёт</h3>
+<form><details class="quote"><summary>Предварительная смета</summary><div id="summary"></div></details>
+<div class="fields">
+<label class="wide">Имя *<input name="name" autocomplete="name" required maxlength="100" placeholder="Как к вам обращаться?"></label>
+<label>Email *<input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="name@example.ru"></label>
+<label>Телефон *<input name="phone" type="tel" autocomplete="tel" required maxlength="30" placeholder="+7 900 000-00-00"></label>
+<fieldset class="wide"><legend>Габариты (Ш × В × Г), мм</legend><div class="dim"><input type="number" min="1" max="99999" name="width" aria-label="Ширина" placeholder="Ширина"><span>×</span><input type="number" min="1" max="99999" name="height" aria-label="Высота" placeholder="Высота"><span>×</span><input type="number" min="1" max="99999" name="depth" aria-label="Глубина" placeholder="Глубина"></div></fieldset>
+<label>Материал<select name="material"><option>Помогите выбрать</option><option>МДФ под эмалью</option><option>Массив дерева</option><option>Шпон</option><option>ЛДСП</option><option>Комбинированный</option></select></label>
+<label>Монтаж<select name="installation"><option>Нужна консультация</option><option>Да</option><option>Нет</option></select></label>
+<label class="wide">Комментарий<textarea name="comment" rows="3" maxlength="2000" placeholder="Расскажите о помещении и пожеланиях"></textarea></label>
+<div class="wide"><label class="upload">Прикрепить файлы<input type="file" id="attach" multiple accept=".jpg,.jpeg,.png,.webp,.pdf"></label><small>Эскизы и фотографии в JPG, PNG, WEBP или PDF. До 5 файлов, всего до 10 МБ.</small><div id="filelist"></div></div>
+</div>
+<div class="consent"><input name="consent" type="checkbox" value="yes" id="agree" required><div><label for="agree">Согласен на обработку персональных данных для ответа на заявку. *</label> <button type="button" class="underline" data-info="policy">Политика конфиденциальности</button></div></div>
+<div role="alert" id="hint"></div><button class="dark" id="send" type="submit">Отправить заявку</button></form>
+<div id="sent" hidden><span>✓</span><h3>Ваша заявка отправлена!</h3><p></p><button class="dark" type="button">Готово</button></div></dialog>
+<footer id="contacts">
+<div class="footgrid">
+<div><a class="brand" href="#top"><svg width="39" height="39" viewBox="0 0 40 40"><rect x="1" y="3" width="17" height="34" rx="6" fill="#744bff"/><rect x="21" y="3" width="17" height="15.5" rx="6" fill="#ffac18"/><rect x="21" y="21.5" width="17" height="15.5" rx="6" fill="#744bff"/></svg>ВекоНика</a><p>Мебельная фабрика в Москве.<br>Делаем мебель на заказ с 1998 года.</p><button class="light" data-calc>Рассчитать проект</button></div>
+<div><h3>Каталог</h3>
+<a href="#catalog" data-type="0">Кухни</a><a href="#catalog" data-type="1">Шкафы</a><a href="#catalog" data-type="2">Гардеробные</a><a href="#catalog" data-type="3">Стеновые панели</a><a href="#catalog">Все категории</a></div>
+<div><h3>Разделы</h3>
+<a href="#works">Проекты</a><button data-info="materials">Материалы и образцы</button><a href="#process">Столярная мастерская</a><a href="#process">Как проходит заказ</a><a href="#estimate">Расчёт стоимости</a><a href="#faq">Вопросы и ответы</a><button data-info="delivery">Доставка и монтаж</button><button data-info="warranty">Гарантия</button>
+<button data-info="policy">Политика конфиденциальности</button><button data-info="cookies">Файлы cookie</button></div>
+<div><h3>Контакты</h3>
+<a href="tel:+74959612614">+7 (495) 961-26-14</a><a href="mailto:vekonika@yandex.ru">vekonika@yandex.ru</a>
+<p>Пн–пт с 9:00 до 18:00</p><address>Москва, Остаповский проезд,<br>д. 24, стр. 1</address><small>Посещение по записи</small></div>
+</div><div class="legalrow"><small>© 2026 Мебельная фабрика «ВекоНика»<br>ООО «ТД ВЕКОНИКА» · ИНН 7743361296 · КПП 774301001 · ОГРН 1217700232342</small><button data-info="cookies">Настроить cookie</button></div>
+</footer>
+<aside id="notice" hidden aria-label="Настройки cookie"><div>Запоминать выбранную мебель?<small>С вашего разрешения сохраним категорию в cookie на 90 дней. <button data-info="cookies">Подробнее</button></small></div><div><button data-choice="essential">Только необходимые</button><button class="dark" data-choice="yes">Разрешить</button></div></aside>
+<dialog id="viewer" aria-labelledby="projectName">
+<button class="dismiss" aria-label="Закрыть галерею">×</button><div class="photo"><img id="large" alt=""><button id="back" aria-label="Предыдущее фото">‹</button><button id="forward" aria-label="Следующее фото">›</button><span id="number" aria-live="polite"></span></div>
+<div class="viewcaption"><div><h3 id="projectName"></h3><p id="material"></p></div><button class="dark" id="similar">Хочу похожий проект</button></div>
+<div id="thumbs"></div></dialog>
+<dialog id="info" aria-labelledby="infoTitle"><button class="dismiss" aria-label="Закрыть раздел">×</button><h3 id="infoTitle"></h3><div id="content"></div></dialog>
+<template id="materials"><h4>Для фасадов</h4><p>МДФ под эмалью позволяет выбрать однотонный цвет. Шпон сохраняет естественный рисунок древесины. Для классических фасадов можно рассмотреть массив дуба или ясеня.</p><h4>Для корпуса и наполнения</h4><p>Выбор между ЛДСП, фанерой и другими материалами зависит от нагрузки и влажности. Перед заказом сравните образцы в мастерской при разном освещении.</p><a href="tel:+74959612614">Записаться по телефону</a></template>
+<template id="delivery"><h4>Москва и Московская область</h4><p>День и время доставки согласуем заранее. Сообщите, если нужен пропуск, есть ограничения по высоте машины или в доме нет грузового лифта.</p><h4>Стоимость</h4><p>Учитываем расстояние, размеры изделий, подъём на этаж и сложность сборки. Доставку и монтаж рассчитываем отдельно от предварительной цены мебели.</p><h4>Приёмка</h4><p>Вместе с мастером проверьте зазоры, крепления, кромки и ход ящиков. Укажите замечания в акте приёмки.</p></template>
+<template id="warranty"><h4>Срок гарантии</h4><p>Проверьте срок для вашего изделия в договоре. Для встроенной мебели, сложных конструкций и отдельных материалов условия могут различаться.</p><h4>Что проверяет мастер</h4><p>Обращайтесь, если разошлись соединения, перекосились дверцы или появились дефекты отделки. Условия для фурнитуры определяет её производитель. Для оценки монтажа важно, кто устанавливал мебель.</p><h4>Что может повлиять на гарантию</h4><p>При осмотре учитываются условия влажности, механические повреждения, самостоятельные изменения и перевозка сторонней организацией.</p><h4>Как сообщить о проблеме</h4><p>Напишите номер договора, опишите проблему и приложите общий снимок мебели и фото дефекта крупным планом.</p><a href="mailto:vekonika@yandex.ru?subject=Гарантийное%20обращение">vekonika@yandex.ru</a></template>
+<template id="policy"><p>Редакция от 20 декабря 2026 года</p><h4>Расчёт и заявка</h4><p>До отправки расчёт и поля формы остаются в браузере. При нажатии «Отправить заявку» сайт передаёт имя, телефон, email, параметры заказа, комментарий, смету и выбранные файлы для подготовки предложения и обратной связи.</p><h4>Хранение</h4><p>Заявка с датой и подтверждением согласия сохраняется в базе сайта Cloudflare D1, вложения — в закрытом хранилище Cloudflare R2. Доступ к данным возможен у администраторов проекта. Не прикладывайте документы, удостоверяющие личность, и сведения третьих лиц.</p><p>Контакт по вопросам заказа — ООО «ТД ВЕКОНИКА», ИНН 7743361296, Москва, Остаповский проезд, д. 24, стр. 1.</p><h4>Настройки и технические данные</h4><p>Выбор настроек хранится в браузере. По разрешению запоминается категория мебели. Рекламных и аналитических счётчиков на странице нет. Платформа размещения может обрабатывать IP-адрес и технические данные запросов для доступа и работы сайта.</p><button data-info="cookies">Настроить cookie</button><h4>Обращения по данным</h4><p>Чтобы уточнить срок хранения заявки, изменить или удалить данные обращения либо отозвать согласие, напишите с указанного в заявке адреса, на <a href="mailto:vekonika@yandex.ru">vekonika@yandex.ru</a>.</p></template>
+<template id="cookies"><h4>Необходимые настройки</h4><p>Браузер хранит ваш выбор в локальном хранилище до 180 дней, чтобы не показывать уведомление при каждом визите. Служебные cookie платформы для входа и доступа управляются отдельно.</p><h4>Запоминание категории</h4><p>Если разрешите, файл cookie vn_kind сохранит номер категории мебели на 90 дней после выбора. Размеры, цены и контактные данные в него не записываются. При отказе этот файл удаляется. В локальном HTML используется хранилище браузера, если оно доступно.</p><p id="choiceState"></p><div class="options"><button data-choice="essential">Только необходимые</button><button class="dark" data-choice="yes">Разрешить</button></div></template>
+</body></html>
+

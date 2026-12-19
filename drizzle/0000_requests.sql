@@ -1,0 +1,7 @@
+CREATE TABLE requests (
+ id TEXT PRIMARY KEY,
+ created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ name TEXT NOT NULL, email TEXT NOT NULL, phone TEXT NOT NULL,
+ dimensions TEXT NOT NULL, material TEXT NOT NULL, installation TEXT NOT NULL,
+ comment TEXT NOT NULL, estimate TEXT NOT NULL, files TEXT NOT NULL, consent TEXT NOT NULL
+);
